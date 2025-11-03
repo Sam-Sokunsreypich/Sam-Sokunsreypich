@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hi, I'm Sam Sokunsreypich 👋
+
+<p align="center">
+  <img src="https://i.pinimg.com/originals/da/76/c1/da76c13edbe408e97b35cda97b0e7f16.gif" width="400" alt="Coding animation" />
+</p>
 
 <!--
 **Sam-Sokunsreypich/Sam-Sokunsreypich** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
